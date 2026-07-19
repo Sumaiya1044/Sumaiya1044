@@ -84,12 +84,3 @@ I build clean, responsive user interfaces with React and Next.js, and I'm curren
 
 ---
 
-<p align="center"><i>"Every expert was once a beginner. Keep building, keep growing."</i> 🌸</p>
-
-<p align="center">
-  ⭐ If you find my work helpful, consider giving a star! ⭐
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sumaiya1044&label=Profile+Views&color=a855f7&style=flat" alt="Profile Views" />
-</p>
