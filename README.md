@@ -12,8 +12,9 @@
 ```
 name     : Sumaiya Jahan
 role     : Frontend Developer
-focus    : React & Next.js (Frontend Complete)
+focus    : React & Next.js 
 location : Bangladesh 🇧🇩
+email    :jahansumaiya684@gmail.com 
 status   : Open to opportunities ✅
 ```
 
